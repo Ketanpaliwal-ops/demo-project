@@ -13,4 +13,8 @@ public class HelloController {
     public String green(){
         return "<h1>bye bye murak</h1>";
     }
+    @GetMapping("/book")
+    public String book(){
+        return "<h1>Book Information</h1>";
+    }
 }
